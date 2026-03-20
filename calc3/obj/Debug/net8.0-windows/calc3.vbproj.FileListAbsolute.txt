@@ -1,0 +1,16 @@
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.Form1.resources
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.vbproj.GenerateResource.cache
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.GeneratedMSBuildEditorConfig.editorconfig
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.AssemblyInfoInputs.cache
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.AssemblyInfo.vb
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.vbproj.CoreCompileInputs.cache
+h:\IT lvl 2\calc3\bin\Debug\net8.0-windows\calc3.exe
+h:\IT lvl 2\calc3\bin\Debug\net8.0-windows\calc3.deps.json
+h:\IT lvl 2\calc3\bin\Debug\net8.0-windows\calc3.runtimeconfig.json
+h:\IT lvl 2\calc3\bin\Debug\net8.0-windows\calc3.dll
+h:\IT lvl 2\calc3\bin\Debug\net8.0-windows\calc3.pdb
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.dll
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\refint\calc3.dll
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.pdb
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\calc3.genruntimeconfig.cache
+h:\IT lvl 2\calc3\obj\Debug\net8.0-windows\ref\calc3.dll
